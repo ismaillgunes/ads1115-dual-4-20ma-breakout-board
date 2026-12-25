@@ -1,0 +1,13 @@
+(version 1)
+(rule "Minimum thermal relief spoke count 1"
+	(constraint min_resolved_spokes 1)
+)
+
+(rule "silk_text_min_0.7mm_front"
+	(layer "F.SilkS")
+	(constraint text_height (min 0.7mm))
+)
+(rule "silk_text_min_0.7mm_back"
+	(layer "B.SilkS")
+	(constraint text_height (min 0.7mm))
+)
